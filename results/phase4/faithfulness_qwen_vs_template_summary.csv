@@ -1,0 +1,9 @@
+run,condition,recall_sel,recall_sel_selfreport,recall_sel_original,precision_sel,tie_ordered,recall3,recall3_original,precision,halluc_feat,halluc_asset,top1,rank_tau,num_unsupported,flat_unhedged,graph_overclaim,outcome_claim,cited_mismatch,top_edge_mentioned,low_edge_credited,invented_attribution,words
+narr_qwen_v2,features,0.737,0.883,0.737,0.715,0.16,0.72,0.72,0.987,0.04,0.0,0.76,0.929,0.01,0.0,0.0,0.0,1.16,,,,110.72
+narr_qwen_v2,full,0.746,0.878,0.746,0.836,0.16,0.827,0.827,1.0,0.0,0.0,0.84,0.974,0.004,0.0,0.0,0.0,0.96,0.52,0.067,,133.04
+narr_qwen_v2,no_mask,0.359,0.67,0.359,0.743,0.0,0.36,0.36,1.0,0.0,0.0,0.2,0.288,0.0,0.0,0.0,0.0,3.2,,,0.6,85.48
+narr_qwen_v2,shuffled,0.591,0.963,0.526,0.777,0.32,0.627,0.573,0.985,0.08,0.0,0.64,0.896,0.018,0.0,0.0,0.0,2.04,0.6,0.133,,137.0
+narr_template,features,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,,,,59.08
+narr_template,full,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,,83.08
+narr_template,no_mask,0.501,0.501,0.501,0.84,0.0,0.48,0.48,1.0,0.0,0.0,0.04,0.227,0.0,0.0,0.0,0.0,0.0,,,0.0,41.96
+narr_template,shuffled,1.0,1.0,0.61,1.0,0.0,1.0,0.653,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,,83.04

@@ -1,0 +1,8 @@
+# data and model files are large and rebuilt by the scripts
+out/
+models/
+*.parquet
+prices_daily.csv
+tokens.csv
+__pycache__/
+.ipynb_checkpoints/

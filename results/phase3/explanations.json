@@ -1,0 +1,2355 @@
+[
+ {
+  "case_type": "true_liquidation",
+  "wallet": "0x6544f40f825885431c943819c251d6eb52c803e2",
+  "snapshot": "2026-11-15",
+  "model_risk": 0.8876,
+  "liquidated_within_7d": true,
+  "top_features": [
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.995,
+    "raw_value": 12.0
+   },
+   {
+    "feature": "ltv_proxy",
+    "mask": 0.994,
+    "raw_value": 0.6948578141051261
+   },
+   {
+    "feature": "ltv_chg_7d",
+    "mask": 0.991,
+    "raw_value": 0.14532760983243787
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.99,
+    "raw_value": -0.08208157458457777
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.985,
+    "raw_value": 0.3244560185185037
+   },
+   {
+    "feature": "eth_ret_7d",
+    "mask": 0.018,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "eth_dd_30d",
+    "mask": 0.014,
+    "raw_value": -0.2842265287838688
+   },
+   {
+    "feature": "n_debt_assets",
+    "mask": 0.012,
+    "raw_value": 1.0
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 99598.0,
+    "score": 0.772
+   },
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 93980.0,
+    "score": 0.008
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 93980.0,
+    "score": 0.999
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 99598.0,
+    "score": 0.999
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "mean_mask": 0.032,
+    "n_edges": 6480
+   },
+   {
+    "asset": "WETH",
+    "mean_mask": 0.03,
+    "n_edges": 4888
+   }
+  ]
+ },
+ {
+  "case_type": "true_liquidation",
+  "wallet": "0x901bd9ef18da00b43985b608ee831a79c4070c30",
+  "snapshot": "2026-11-15",
+  "model_risk": 0.8745,
+  "liquidated_within_7d": true,
+  "top_features": [
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.988,
+    "raw_value": 53.0
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.988,
+    "raw_value": 0.1525115740739693
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.987,
+    "raw_value": -0.08226242484905401
+   },
+   {
+    "feature": "eth_ret_7d",
+    "mask": 0.026,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "eth_dd_30d",
+    "mask": 0.017,
+    "raw_value": -0.2842265287838688
+   },
+   {
+    "feature": "coll_ret_7d",
+    "mask": 0.016,
+    "raw_value": -0.20656801147235362
+   },
+   {
+    "feature": "ltv_proxy",
+    "mask": 0.016,
+    "raw_value": 0.03570189625725311
+   },
+   {
+    "feature": "n_coll_assets",
+    "mask": 0.014,
+    "raw_value": 4.0
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 24346.0,
+    "score": 0.993
+   },
+   {
+    "asset": "LINK",
+    "type": "supply",
+    "usd_90d": 16210.0,
+    "score": 0.385
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 7844.0,
+    "score": 0.008
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "LINK",
+    "type": "supply",
+    "usd_90d": 16210.0,
+    "score": 0.999
+   },
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 24346.0,
+    "score": 0.999
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 7844.0,
+    "score": 0.998
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "WETH",
+    "mean_mask": 0.033,
+    "n_edges": 4888
+   },
+   {
+    "asset": "LINK",
+    "mean_mask": 0.031,
+    "n_edges": 490
+   },
+   {
+    "asset": "USDC",
+    "mean_mask": 0.03,
+    "n_edges": 6480
+   }
+  ]
+ },
+ {
+  "case_type": "true_liquidation",
+  "wallet": "0x02c25e8bdb8329bd516ad126af8325456d17c554",
+  "snapshot": "2026-11-15",
+  "model_risk": 0.8647,
+  "liquidated_within_7d": true,
+  "top_features": [
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.992,
+    "raw_value": 1.8370949074073906
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.991,
+    "raw_value": -0.08648130294995966
+   },
+   {
+    "feature": "ltv_chg_7d",
+    "mask": 0.985,
+    "raw_value": 0.0824632637504894
+   },
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.979,
+    "raw_value": 24.0
+   },
+   {
+    "feature": "eth_dd_30d",
+    "mask": 0.017,
+    "raw_value": -0.2842265287838688
+   },
+   {
+    "feature": "eth_ret_7d",
+    "mask": 0.016,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "n_coll_assets",
+    "mask": 0.013,
+    "raw_value": 3.0
+   },
+   {
+    "feature": "coll_vol_30d",
+    "mask": 0.013,
+    "raw_value": 0.035943911535181984
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "AAVE",
+    "type": "supply",
+    "usd_90d": 2879.0,
+    "score": 0.009
+   },
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 7068.0,
+    "score": 0.006
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "AAVE",
+    "type": "supply",
+    "usd_90d": 2879.0,
+    "score": 1.0
+   },
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 7068.0,
+    "score": 0.999
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "AAVE",
+    "mean_mask": 0.034,
+    "n_edges": 445
+   },
+   {
+    "asset": "USDT",
+    "mean_mask": 0.03,
+    "n_edges": 5850
+   }
+  ]
+ },
+ {
+  "case_type": "true_liquidation",
+  "wallet": "0xf0b581d552c408785cfa29efee1d98bbd09802ce",
+  "snapshot": "2026-11-15",
+  "model_risk": 0.8639,
+  "liquidated_within_7d": true,
+  "top_features": [
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.993,
+    "raw_value": 20.0
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.993,
+    "raw_value": -0.08208157458457777
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.989,
+    "raw_value": 0.07709490740739966
+   },
+   {
+    "feature": "eth_ret_7d",
+    "mask": 0.025,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "eth_dd_30d",
+    "mask": 0.016,
+    "raw_value": -0.2842265287838688
+   },
+   {
+    "feature": "coll_ret_7d",
+    "mask": 0.015,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "ltv_chg_7d",
+    "mask": 0.013,
+    "raw_value": 0.056775352465197354
+   },
+   {
+    "feature": "ltv_proxy",
+    "mask": 0.013,
+    "raw_value": 0.2714611308511971
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 12999.0,
+    "score": 0.006
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 12999.0,
+    "score": 0.998
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "mean_mask": 0.031,
+    "n_edges": 6480
+   }
+  ]
+ },
+ {
+  "case_type": "true_liquidation",
+  "wallet": "0x26560857fb240b3941e41e16567bf81c9c2080f8",
+  "snapshot": "2026-11-15",
+  "model_risk": 0.8666,
+  "liquidated_within_7d": true,
+  "top_features": [
+   {
+    "feature": "coll_ret_7d",
+    "mask": 0.997,
+    "raw_value": -0.2071537484870797
+   },
+   {
+    "feature": "ltv_proxy",
+    "mask": 0.994,
+    "raw_value": 0.7211194295074447
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.992,
+    "raw_value": -0.07918185914186422
+   },
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.991,
+    "raw_value": 7.0
+   },
+   {
+    "feature": "ltv_chg_7d",
+    "mask": 0.99,
+    "raw_value": 0.1498749797564698
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.99,
+    "raw_value": 0.07709490740739966
+   },
+   {
+    "feature": "eth_ret_7d",
+    "mask": 0.013,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "supply_usd",
+    "mask": 0.013,
+    "raw_value": 2061.2616184526937
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 8454.0,
+    "score": 0.85
+   },
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 5994.0,
+    "score": 0.004
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 5994.0,
+    "score": 0.998
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 8454.0,
+    "score": 0.998
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "USDT",
+    "mean_mask": 0.031,
+    "n_edges": 5850
+   },
+   {
+    "asset": "WETH",
+    "mean_mask": 0.031,
+    "n_edges": 4888
+   }
+  ]
+ },
+ {
+  "case_type": "true_liquidation",
+  "wallet": "0x92561d51c73d545a24d0525d0c616d83562ffcc2",
+  "snapshot": "2026-10-25",
+  "model_risk": 0.8562,
+  "liquidated_within_7d": true,
+  "top_features": [
+   {
+    "feature": "n_debt_assets",
+    "mask": 0.997,
+    "raw_value": 4.0
+   },
+   {
+    "feature": "n_ev_30d",
+    "mask": 0.995,
+    "raw_value": 184.0
+   },
+   {
+    "feature": "n_borrow_30d",
+    "mask": 0.995,
+    "raw_value": 72.0
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.988,
+    "raw_value": 0.40390046296306537
+   },
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.987,
+    "raw_value": 19.0
+   },
+   {
+    "feature": "days_since_last_repay",
+    "mask": 0.014,
+    "raw_value": 17.380150462963
+   },
+   {
+    "feature": "ltv_proxy",
+    "mask": 0.013,
+    "raw_value": 0.11787172566084264
+   },
+   {
+    "feature": "top_collateral_share",
+    "mask": 0.012,
+    "raw_value": 0.6068880274456078
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "RLUSD",
+    "type": "borrow",
+    "usd_90d": 5515.0,
+    "score": 0.99
+   },
+   {
+    "asset": "USDC",
+    "type": "supply",
+    "usd_90d": 27247.0,
+    "score": 0.983
+   },
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 55614.0,
+    "score": 0.663
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 46126.0,
+    "score": 0.014
+   },
+   {
+    "asset": "AAVE",
+    "type": "supply",
+    "usd_90d": 68437.0,
+    "score": 0.007
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "AAVE",
+    "type": "supply",
+    "usd_90d": 68437.0,
+    "score": 1.0
+   },
+   {
+    "asset": "RLUSD",
+    "type": "borrow",
+    "usd_90d": 5515.0,
+    "score": 0.999
+   },
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 55614.0,
+    "score": 0.999
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 46126.0,
+    "score": 0.999
+   },
+   {
+    "asset": "USDC",
+    "type": "supply",
+    "usd_90d": 27247.0,
+    "score": 0.999
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "RLUSD",
+    "mean_mask": 0.113,
+    "n_edges": 28
+   },
+   {
+    "asset": "PYUSD",
+    "mean_mask": 0.062,
+    "n_edges": 54
+   },
+   {
+    "asset": "AAVE",
+    "mean_mask": 0.032,
+    "n_edges": 349
+   },
+   {
+    "asset": "WETH",
+    "mean_mask": 0.03,
+    "n_edges": 4088
+   }
+  ]
+ },
+ {
+  "case_type": "true_liquidation",
+  "wallet": "0x029bccc5e1c6206c1218f3224e888e878f82dc4e",
+  "snapshot": "2026-11-15",
+  "model_risk": 0.8534,
+  "liquidated_within_7d": true,
+  "top_features": [
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.996,
+    "raw_value": 4.0
+   },
+   {
+    "feature": "coll_ret_7d",
+    "mask": 0.995,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "ltv_proxy",
+    "mask": 0.994,
+    "raw_value": 0.6658984407550649
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.992,
+    "raw_value": -0.08208157458457777
+   },
+   {
+    "feature": "ltv_chg_7d",
+    "mask": 0.99,
+    "raw_value": 0.13927083616482117
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.985,
+    "raw_value": 0.12834490740738147
+   },
+   {
+    "feature": "eth_ret_7d",
+    "mask": 0.016,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "eth_dd_30d",
+    "mask": 0.014,
+    "raw_value": -0.2842265287838688
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 2000.0,
+    "score": 0.464
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 1873.0,
+    "score": 0.019
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 1873.0,
+    "score": 0.997
+   },
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 2000.0,
+    "score": 0.996
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "mean_mask": 0.032,
+    "n_edges": 6480
+   },
+   {
+    "asset": "WETH",
+    "mean_mask": 0.03,
+    "n_edges": 4888
+   }
+  ]
+ },
+ {
+  "case_type": "true_liquidation",
+  "wallet": "0x3ddf017bca64b79dcbfeb56170a5c18e534b82f5",
+  "snapshot": "2026-11-15",
+  "model_risk": 0.864,
+  "liquidated_within_7d": true,
+  "top_features": [
+   {
+    "feature": "ltv_proxy",
+    "mask": 0.998,
+    "raw_value": 0.6022620594005799
+   },
+   {
+    "feature": "coll_ret_7d",
+    "mask": 0.997,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.993,
+    "raw_value": -0.08208157458457777
+   },
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.992,
+    "raw_value": 6.0
+   },
+   {
+    "feature": "ltv_chg_7d",
+    "mask": 0.992,
+    "raw_value": 0.12614764406207574
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.99,
+    "raw_value": 0.12862268518529163
+   },
+   {
+    "feature": "eth_dd_30d",
+    "mask": 0.013,
+    "raw_value": -0.2842265287838688
+   },
+   {
+    "feature": "eth_ret_7d",
+    "mask": 0.013,
+    "raw_value": -0.20891763629494786
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 73853.0,
+    "score": 0.959
+   },
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 74956.0,
+    "score": 0.01
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 74956.0,
+    "score": 0.999
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 73853.0,
+    "score": 0.999
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "USDT",
+    "mean_mask": 0.031,
+    "n_edges": 5850
+   },
+   {
+    "asset": "WETH",
+    "mean_mask": 0.031,
+    "n_edges": 4888
+   }
+  ]
+ },
+ {
+  "case_type": "true_liquidation",
+  "wallet": "0xbf0fc547a8624a8540e99c8dc434e464e171f598",
+  "snapshot": "2026-11-15",
+  "model_risk": 0.8568,
+  "liquidated_within_7d": true,
+  "top_features": [
+   {
+    "feature": "coll_ret_7d",
+    "mask": 0.997,
+    "raw_value": -0.2089176362949479
+   },
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.995,
+    "raw_value": 3.0
+   },
+   {
+    "feature": "ltv_proxy",
+    "mask": 0.995,
+    "raw_value": 0.7587182467581768
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.993,
+    "raw_value": -0.08208157458457777
+   },
+   {
+    "feature": "ltv_chg_7d",
+    "mask": 0.989,
+    "raw_value": 0.15868384452094797
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.986,
+    "raw_value": 0.3647337962963775
+   },
+   {
+    "feature": "eth_ret_7d",
+    "mask": 0.014,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "n_ev_30d",
+    "mask": 0.012,
+    "raw_value": 9.0
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 12577.0,
+    "score": 0.996
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 16649.0,
+    "score": 0.014
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 16649.0,
+    "score": 0.998
+   },
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 12577.0,
+    "score": 0.998
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "mean_mask": 0.032,
+    "n_edges": 6480
+   },
+   {
+    "asset": "WETH",
+    "mean_mask": 0.03,
+    "n_edges": 4888
+   }
+  ]
+ },
+ {
+  "case_type": "true_liquidation",
+  "wallet": "0xe0ff64afbe15dde24931dd900b93f685ad2b0760",
+  "snapshot": "2026-11-15",
+  "model_risk": 0.8441,
+  "liquidated_within_7d": true,
+  "top_features": [
+   {
+    "feature": "coll_ret_7d",
+    "mask": 0.992,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.992,
+    "raw_value": 0.3647337962963775
+   },
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.99,
+    "raw_value": 3.0
+   },
+   {
+    "feature": "ltv_proxy",
+    "mask": 0.99,
+    "raw_value": 0.7309081722422711
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.989,
+    "raw_value": -0.08208157458457777
+   },
+   {
+    "feature": "ltv_chg_7d",
+    "mask": 0.986,
+    "raw_value": 0.15286744355859638
+   },
+   {
+    "feature": "eth_ret_7d",
+    "mask": 0.016,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "supply_usd",
+    "mask": 0.014,
+    "raw_value": 1597.7622813144944
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 943.0,
+    "score": 0.431
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 943.0,
+    "score": 0.995
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "WETH",
+    "mean_mask": 0.03,
+    "n_edges": 4888
+   }
+  ]
+ },
+ {
+  "case_type": "true_liquidation",
+  "wallet": "0x78912275e6e1c06e64d7459bc566f9832336cfe3",
+  "snapshot": "2026-11-15",
+  "model_risk": 0.8529,
+  "liquidated_within_7d": true,
+  "top_features": [
+   {
+    "feature": "ltv_proxy",
+    "mask": 0.996,
+    "raw_value": 0.668751750066251
+   },
+   {
+    "feature": "coll_ret_7d",
+    "mask": 0.996,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.995,
+    "raw_value": 4.0
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.992,
+    "raw_value": -0.08208157458457777
+   },
+   {
+    "feature": "ltv_chg_7d",
+    "mask": 0.988,
+    "raw_value": 0.13989423579203264
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.988,
+    "raw_value": 1.8375115740741421
+   },
+   {
+    "feature": "eth_ret_7d",
+    "mask": 0.015,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "eth_dd_30d",
+    "mask": 0.013,
+    "raw_value": -0.2842265287838688
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 25992.0,
+    "score": 0.999
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 1927.0,
+    "score": 0.006
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 25992.0,
+    "score": 0.998
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 1927.0,
+    "score": 0.996
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "mean_mask": 0.032,
+    "n_edges": 6480
+   },
+   {
+    "asset": "WETH",
+    "mean_mask": 0.03,
+    "n_edges": 4888
+   }
+  ]
+ },
+ {
+  "case_type": "true_liquidation",
+  "wallet": "0xd8f99930426bfd583cb7a594ebe10d07ff8ff527",
+  "snapshot": "2026-11-15",
+  "model_risk": 0.8395,
+  "liquidated_within_7d": true,
+  "top_features": [
+   {
+    "feature": "coll_ret_7d",
+    "mask": 0.999,
+    "raw_value": -0.1956644649476793
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.99,
+    "raw_value": 0.9007060185185765
+   },
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.99,
+    "raw_value": 29.0
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.983,
+    "raw_value": -0.0787706955084481
+   },
+   {
+    "feature": "ltv_proxy",
+    "mask": 0.019,
+    "raw_value": 0.03412526658053109
+   },
+   {
+    "feature": "eth_ret_7d",
+    "mask": 0.018,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "n_debt_assets",
+    "mask": 0.016,
+    "raw_value": 3.0
+   },
+   {
+    "feature": "n_coll_assets",
+    "mask": 0.014,
+    "raw_value": 15.0
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "LDO",
+    "type": "supply",
+    "usd_90d": 10.0,
+    "score": 0.794
+   },
+   {
+    "asset": "AAVE",
+    "type": "supply",
+    "usd_90d": 200.0,
+    "score": 0.738
+   },
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 485.0,
+    "score": 0.121
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 173.0,
+    "score": 0.032
+   },
+   {
+    "asset": "LINK",
+    "type": "supply",
+    "usd_90d": 72.0,
+    "score": 0.006
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "LDO",
+    "type": "supply",
+    "usd_90d": 10.0,
+    "score": 0.999
+   },
+   {
+    "asset": "AAVE",
+    "type": "supply",
+    "usd_90d": 200.0,
+    "score": 0.998
+   },
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 485.0,
+    "score": 0.994
+   },
+   {
+    "asset": "LINK",
+    "type": "supply",
+    "usd_90d": 72.0,
+    "score": 0.993
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 173.0,
+    "score": 0.989
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "LINK",
+    "mean_mask": 0.037,
+    "n_edges": 490
+   },
+   {
+    "asset": "USDT",
+    "mean_mask": 0.032,
+    "n_edges": 5850
+   },
+   {
+    "asset": "WETH",
+    "mean_mask": 0.03,
+    "n_edges": 4888
+   },
+   {
+    "asset": "AAVE",
+    "mean_mask": 0.022,
+    "n_edges": 445
+   }
+  ]
+ },
+ {
+  "case_type": "true_liquidation",
+  "wallet": "0xca989c0f16ee71988da91d042b3f4b8579d5fbd9",
+  "snapshot": "2026-11-15",
+  "model_risk": 0.8549,
+  "liquidated_within_7d": true,
+  "top_features": [
+   {
+    "feature": "coll_ret_7d",
+    "mask": 0.997,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.995,
+    "raw_value": -0.08208157458457778
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.994,
+    "raw_value": 0.11209490740748151
+   },
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.989,
+    "raw_value": 12.0
+   },
+   {
+    "feature": "ltv_proxy",
+    "mask": 0.015,
+    "raw_value": 0.03933108620319491
+   },
+   {
+    "feature": "eth_dd_30d",
+    "mask": 0.014,
+    "raw_value": -0.2842265287838688
+   },
+   {
+    "feature": "n_borrow_30d",
+    "mask": 0.011,
+    "raw_value": 5.0
+   },
+   {
+    "feature": "eth_ret_7d",
+    "mask": 0.011,
+    "raw_value": -0.20891763629494786
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 46800.0,
+    "score": 0.998
+   },
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 20443.0,
+    "score": 0.007
+   },
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 13993.0,
+    "score": 0.007
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 20443.0,
+    "score": 0.998
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 46800.0,
+    "score": 0.998
+   },
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 13993.0,
+    "score": 0.997
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "mean_mask": 0.034,
+    "n_edges": 6480
+   },
+   {
+    "asset": "USDT",
+    "mean_mask": 0.031,
+    "n_edges": 5850
+   },
+   {
+    "asset": "WETH",
+    "mean_mask": 0.027,
+    "n_edges": 4888
+   }
+  ]
+ },
+ {
+  "case_type": "true_liquidation",
+  "wallet": "0x163f39bf4691a634935f89a53281490988031309",
+  "snapshot": "2026-11-15",
+  "model_risk": 0.8487,
+  "liquidated_within_7d": true,
+  "top_features": [
+   {
+    "feature": "ltv_proxy",
+    "mask": 0.999,
+    "raw_value": 0.5183624294719948
+   },
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.996,
+    "raw_value": 6.0
+   },
+   {
+    "feature": "ltv_chg_7d",
+    "mask": 0.993,
+    "raw_value": 0.1084140832453867
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.99,
+    "raw_value": -0.08208157458457777
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.985,
+    "raw_value": 0.35737268518528253
+   },
+   {
+    "feature": "eth_ret_7d",
+    "mask": 0.018,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "eth_dd_30d",
+    "mask": 0.014,
+    "raw_value": -0.2842265287838688
+   },
+   {
+    "feature": "n_ev_30d",
+    "mask": 0.012,
+    "raw_value": 3.0
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 9051.0,
+    "score": 0.864
+   },
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 23998.0,
+    "score": 0.006
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 23998.0,
+    "score": 0.998
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 9051.0,
+    "score": 0.997
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "mean_mask": 0.032,
+    "n_edges": 6480
+   },
+   {
+    "asset": "WETH",
+    "mean_mask": 0.03,
+    "n_edges": 4888
+   }
+  ]
+ },
+ {
+  "case_type": "true_liquidation",
+  "wallet": "0x1b44653227a22b5ea4845b453b7a061a9aaeb39a",
+  "snapshot": "2026-11-15",
+  "model_risk": 0.8401,
+  "liquidated_within_7d": true,
+  "top_features": [
+   {
+    "feature": "ltv_proxy",
+    "mask": 0.996,
+    "raw_value": 0.6755053101611481
+   },
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.996,
+    "raw_value": 4.0
+   },
+   {
+    "feature": "ltv_chg_7d",
+    "mask": 0.994,
+    "raw_value": 0.10479212446274278
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.994,
+    "raw_value": -0.05973578828043613
+   },
+   {
+    "feature": "n_debt_assets",
+    "mask": 0.994,
+    "raw_value": 2.0
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.987,
+    "raw_value": 1.859039351851834
+   },
+   {
+    "feature": "eth_ret_7d",
+    "mask": 0.015,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "eth_dd_30d",
+    "mask": 0.013,
+    "raw_value": -0.2842265287838688
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 6647.0,
+    "score": 0.278
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 6647.0,
+    "score": 0.997
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "mean_mask": 0.031,
+    "n_edges": 6480
+   }
+  ]
+ },
+ {
+  "case_type": "false_alarm",
+  "wallet": "0xfcb4e71bc4b5fbbf7c558a94161db194c2e653de",
+  "snapshot": "2026-11-15",
+  "model_risk": 0.8708,
+  "liquidated_within_7d": false,
+  "top_features": [
+   {
+    "feature": "ltv_proxy",
+    "mask": 0.998,
+    "raw_value": 0.6904706952837516
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.995,
+    "raw_value": 0.12862268518529163
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.994,
+    "raw_value": -0.07579386931807211
+   },
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.983,
+    "raw_value": 13.0
+   },
+   {
+    "feature": "debt_ret_1d",
+    "mask": 0.979,
+    "raw_value": -0.055924567758938476
+   },
+   {
+    "feature": "coll_ret_7d",
+    "mask": 0.966,
+    "raw_value": -0.19366616016254498
+   },
+   {
+    "feature": "n_borrow_30d",
+    "mask": 0.041,
+    "raw_value": 11.0
+   },
+   {
+    "feature": "eth_ret_7d",
+    "mask": 0.023,
+    "raw_value": -0.20891763629494786
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 20.0,
+    "score": 0.999
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 23880.0,
+    "score": 0.998
+   },
+   {
+    "asset": "WETH",
+    "type": "borrow",
+    "usd_90d": 7936.0,
+    "score": 0.996
+   },
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 29129.0,
+    "score": 0.008
+   },
+   {
+    "asset": "USDT",
+    "type": "supply",
+    "usd_90d": 4.0,
+    "score": 0.008
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 29129.0,
+    "score": 0.999
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 23880.0,
+    "score": 0.999
+   },
+   {
+    "asset": "WETH",
+    "type": "borrow",
+    "usd_90d": 7936.0,
+    "score": 0.998
+   },
+   {
+    "asset": "USDT",
+    "type": "supply",
+    "usd_90d": 4.0,
+    "score": 0.992
+   },
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 20.0,
+    "score": 0.991
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "mean_mask": 0.034,
+    "n_edges": 6480
+   },
+   {
+    "asset": "USDT",
+    "mean_mask": 0.031,
+    "n_edges": 5849
+   },
+   {
+    "asset": "WETH",
+    "mean_mask": 0.027,
+    "n_edges": 4887
+   }
+  ]
+ },
+ {
+  "case_type": "false_alarm",
+  "wallet": "0xde092a220313cede58750434b66d46b5ff494cbb",
+  "snapshot": "2026-08-02",
+  "model_risk": 0.8979,
+  "liquidated_within_7d": false,
+  "top_features": [
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.995,
+    "raw_value": 72.0
+   },
+   {
+    "feature": "n_borrow_30d",
+    "mask": 0.993,
+    "raw_value": 4.0
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.991,
+    "raw_value": 0.2284837962963593
+   },
+   {
+    "feature": "eth_dd_30d",
+    "mask": 0.013,
+    "raw_value": -0.03566161110853816
+   },
+   {
+    "feature": "net_borrow_30d_usd",
+    "mask": 0.012,
+    "raw_value": 4614.69460797855
+   },
+   {
+    "feature": "n_coll_assets",
+    "mask": 0.011,
+    "raw_value": 2.0
+   },
+   {
+    "feature": "n_debt_assets",
+    "mask": 0.011,
+    "raw_value": 1.0
+   },
+   {
+    "feature": "debt_ret_7d",
+    "mask": 0.011,
+    "raw_value": -0.00014704853377955907
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 7034.0,
+    "score": 0.999
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 8116.0,
+    "score": 0.999
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 8116.0,
+    "score": 1.0
+   },
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 7034.0,
+    "score": 0.999
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "mean_mask": 0.036,
+    "n_edges": 4784
+   },
+   {
+    "asset": "WETH",
+    "mean_mask": 0.026,
+    "n_edges": 5119
+   }
+  ]
+ },
+ {
+  "case_type": "false_alarm",
+  "wallet": "0x018b5942068156f92b08ae27fd6ac577f303fcb3",
+  "snapshot": "2026-11-15",
+  "model_risk": 0.8288,
+  "liquidated_within_7d": false,
+  "top_features": [
+   {
+    "feature": "n_debt_assets",
+    "mask": 0.996,
+    "raw_value": 2.0
+   },
+   {
+    "feature": "ltv_proxy",
+    "mask": 0.995,
+    "raw_value": 0.75889815918095
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.992,
+    "raw_value": 0.1525115740739693
+   },
+   {
+    "feature": "ltv_chg_7d",
+    "mask": 0.991,
+    "raw_value": 0.15904100791505904
+   },
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.988,
+    "raw_value": 1.0
+   },
+   {
+    "feature": "coll_ret_7d",
+    "mask": 0.988,
+    "raw_value": -0.20902714907053604
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.987,
+    "raw_value": -0.08215123756490818
+   },
+   {
+    "feature": "eth_ret_7d",
+    "mask": 0.013,
+    "raw_value": -0.20891763629494786
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 270.0,
+    "score": 0.998
+   },
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 200.0,
+    "score": 0.058
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 500.0,
+    "score": 0.021
+   },
+   {
+    "asset": "AAVE",
+    "type": "supply",
+    "usd_90d": 355.0,
+    "score": 0.006
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "AAVE",
+    "type": "supply",
+    "usd_90d": 355.0,
+    "score": 0.999
+   },
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 270.0,
+    "score": 0.994
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 500.0,
+    "score": 0.993
+   },
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 200.0,
+    "score": 0.991
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "AAVE",
+    "mean_mask": 0.04,
+    "n_edges": 445
+   },
+   {
+    "asset": "WETH",
+    "mean_mask": 0.031,
+    "n_edges": 4888
+   },
+   {
+    "asset": "USDT",
+    "mean_mask": 0.031,
+    "n_edges": 5850
+   },
+   {
+    "asset": "USDC",
+    "mean_mask": 0.031,
+    "n_edges": 6480
+   }
+  ]
+ },
+ {
+  "case_type": "false_alarm",
+  "wallet": "0x29359368090ce995a5c14901a269ff4008779e6e",
+  "snapshot": "2026-10-25",
+  "model_risk": 0.8268,
+  "liquidated_within_7d": false,
+  "top_features": [
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.999,
+    "raw_value": -0.011417306747320555
+   },
+   {
+    "feature": "ltv_proxy",
+    "mask": 0.992,
+    "raw_value": 0.6464234390782093
+   },
+   {
+    "feature": "coll_vol_30d",
+    "mask": 0.989,
+    "raw_value": 0.017074632898330888
+   },
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.988,
+    "raw_value": 9.0
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.988,
+    "raw_value": 0.3677893518517976
+   },
+   {
+    "feature": "days_since_last_repay",
+    "mask": 0.015,
+    "raw_value": 27.036956018518595
+   },
+   {
+    "feature": "supply_usd",
+    "mask": 0.013,
+    "raw_value": 2251.65243471653
+   },
+   {
+    "feature": "n_borrow_30d",
+    "mask": 0.012,
+    "raw_value": 4.0
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 3909.0,
+    "score": 0.775
+   },
+   {
+    "asset": "WETH",
+    "type": "borrow",
+    "usd_90d": 365.0,
+    "score": 0.007
+   },
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 7096.0,
+    "score": 0.007
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 7096.0,
+    "score": 0.998
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 3909.0,
+    "score": 0.997
+   },
+   {
+    "asset": "WETH",
+    "type": "borrow",
+    "usd_90d": 365.0,
+    "score": 0.993
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "USDT",
+    "mean_mask": 0.032,
+    "n_edges": 5436
+   },
+   {
+    "asset": "WETH",
+    "mean_mask": 0.03,
+    "n_edges": 4087
+   }
+  ]
+ },
+ {
+  "case_type": "false_alarm",
+  "wallet": "0x8f08ee5e3e44bdc28127e050fcb13f5e4671433d",
+  "snapshot": "2026-11-15",
+  "model_risk": 0.837,
+  "liquidated_within_7d": false,
+  "top_features": [
+   {
+    "feature": "ltv_proxy",
+    "mask": 0.998,
+    "raw_value": 0.631508754522031
+   },
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.995,
+    "raw_value": 7.0
+   },
+   {
+    "feature": "coll_ret_7d",
+    "mask": 0.994,
+    "raw_value": -0.2183963877563067
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.992,
+    "raw_value": -0.08997330135277247
+   },
+   {
+    "feature": "ltv_chg_7d",
+    "mask": 0.987,
+    "raw_value": 0.13826632150990842
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.985,
+    "raw_value": 0.11459490740730871
+   },
+   {
+    "feature": "days_since_last_repay",
+    "mask": 0.014,
+    "raw_value": 0.8845949074075179
+   },
+   {
+    "feature": "supply_usd",
+    "mask": 0.013,
+    "raw_value": 2679.1933499904962
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 365.0,
+    "score": 0.989
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 365.0,
+    "score": 0.993
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "mean_mask": 0.031,
+    "n_edges": 6480
+   }
+  ]
+ },
+ {
+  "case_type": "false_alarm",
+  "wallet": "0x0ece0b16103922a4288f17832b83b3bfcdfb64f8",
+  "snapshot": "2026-11-15",
+  "model_risk": 0.8462,
+  "liquidated_within_7d": false,
+  "top_features": [
+   {
+    "feature": "ltv_proxy",
+    "mask": 0.997,
+    "raw_value": 0.6164499639914678
+   },
+   {
+    "feature": "coll_ret_7d",
+    "mask": 0.996,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.993,
+    "raw_value": -0.08208157458457777
+   },
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.993,
+    "raw_value": 4.0
+   },
+   {
+    "feature": "ltv_chg_7d",
+    "mask": 0.991,
+    "raw_value": 0.12911939151051932
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.989,
+    "raw_value": 0.3647337962963775
+   },
+   {
+    "feature": "eth_dd_30d",
+    "mask": 0.014,
+    "raw_value": -0.2842265287838688
+   },
+   {
+    "feature": "eth_ret_7d",
+    "mask": 0.013,
+    "raw_value": -0.20891763629494786
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 99979.0,
+    "score": 0.73
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 11564.0,
+    "score": 0.619
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 99979.0,
+    "score": 0.999
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 11564.0,
+    "score": 0.997
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "USDT",
+    "mean_mask": 0.031,
+    "n_edges": 5850
+   },
+   {
+    "asset": "WETH",
+    "mean_mask": 0.031,
+    "n_edges": 4888
+   }
+  ]
+ },
+ {
+  "case_type": "false_alarm",
+  "wallet": "0x372cae7fa19b81a9786a9081704ea1e2dad576b7",
+  "snapshot": "2026-03-29",
+  "model_risk": 0.8555,
+  "liquidated_within_7d": false,
+  "top_features": [
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.994,
+    "raw_value": 17.0
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.992,
+    "raw_value": 1.5569560185185765
+   },
+   {
+    "feature": "ltv_chg_7d",
+    "mask": 0.991,
+    "raw_value": 0.051831352461066627
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.988,
+    "raw_value": -0.07976809807336127
+   },
+   {
+    "feature": "debt_usd",
+    "mask": 0.015,
+    "raw_value": 4276786.880457533
+   },
+   {
+    "feature": "days_since_last_repay",
+    "mask": 0.014,
+    "raw_value": 68.96737268518518
+   },
+   {
+    "feature": "supply_usd",
+    "mask": 0.013,
+    "raw_value": 9038250.412506014
+   },
+   {
+    "feature": "coll_vol_30d",
+    "mask": 0.013,
+    "raw_value": 0.03510800076112875
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 4899122.0,
+    "score": 0.946
+   },
+   {
+    "asset": "AAVE",
+    "type": "supply",
+    "usd_90d": 1979563.0,
+    "score": 0.94
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "AAVE",
+    "type": "supply",
+    "usd_90d": 1979563.0,
+    "score": 1.0
+   },
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 4899122.0,
+    "score": 1.0
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "mean_mask": 0.032,
+    "n_edges": 7111
+   },
+   {
+    "asset": "AAVE",
+    "mean_mask": 0.023,
+    "n_edges": 609
+   }
+  ]
+ },
+ {
+  "case_type": "false_alarm",
+  "wallet": "0x2b8eb3ea83be534f1a3783552152f73c6e0c031f",
+  "snapshot": "2026-11-15",
+  "model_risk": 0.8459,
+  "liquidated_within_7d": false,
+  "top_features": [
+   {
+    "feature": "ltv_proxy",
+    "mask": 0.997,
+    "raw_value": 0.6137263563496924
+   },
+   {
+    "feature": "coll_ret_7d",
+    "mask": 0.996,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.993,
+    "raw_value": -0.08208157458457778
+   },
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.993,
+    "raw_value": 4.0
+   },
+   {
+    "feature": "ltv_chg_7d",
+    "mask": 0.991,
+    "raw_value": 0.1285489144532374
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.989,
+    "raw_value": 0.3647337962963775
+   },
+   {
+    "feature": "eth_dd_30d",
+    "mask": 0.014,
+    "raw_value": -0.2842265287838688
+   },
+   {
+    "feature": "eth_ret_7d",
+    "mask": 0.013,
+    "raw_value": -0.20891763629494786
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 11564.0,
+    "score": 0.988
+   },
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 99973.0,
+    "score": 0.345
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 99973.0,
+    "score": 0.999
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 11564.0,
+    "score": 0.997
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "USDT",
+    "mean_mask": 0.031,
+    "n_edges": 5850
+   },
+   {
+    "asset": "WETH",
+    "mean_mask": 0.031,
+    "n_edges": 4888
+   }
+  ]
+ },
+ {
+  "case_type": "false_alarm",
+  "wallet": "0x5975e32ef9924a2415f2cb185595e9461fb04eb1",
+  "snapshot": "2026-11-15",
+  "model_risk": 0.8448,
+  "liquidated_within_7d": false,
+  "top_features": [
+   {
+    "feature": "coll_ret_7d",
+    "mask": 0.997,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "ltv_chg_7d",
+    "mask": 0.993,
+    "raw_value": 0.1425211045011282
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.993,
+    "raw_value": -0.08208157458457778
+   },
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.993,
+    "raw_value": 3.0
+   },
+   {
+    "feature": "ltv_proxy",
+    "mask": 0.992,
+    "raw_value": 0.6804332696269487
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.988,
+    "raw_value": 0.11209490740748151
+   },
+   {
+    "feature": "eth_ret_7d",
+    "mask": 0.015,
+    "raw_value": -0.20891763629494786
+   },
+   {
+    "feature": "eth_dd_30d",
+    "mask": 0.014,
+    "raw_value": -0.2842265287838688
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 471270.0,
+    "score": 0.844
+   },
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 349919.0,
+    "score": 0.744
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "USDT",
+    "type": "borrow",
+    "usd_90d": 349919.0,
+    "score": 0.999
+   },
+   {
+    "asset": "WETH",
+    "type": "supply",
+    "usd_90d": 471270.0,
+    "score": 0.999
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "USDT",
+    "mean_mask": 0.031,
+    "n_edges": 5850
+   },
+   {
+    "asset": "WETH",
+    "mean_mask": 0.031,
+    "n_edges": 4888
+   }
+  ]
+ },
+ {
+  "case_type": "false_alarm",
+  "wallet": "0x51bc0d688f5a46ecb29644329a9726e12233adbf",
+  "snapshot": "2026-05-17",
+  "model_risk": 0.8371,
+  "liquidated_within_7d": false,
+  "top_features": [
+   {
+    "feature": "coll_vol_30d",
+    "mask": 0.998,
+    "raw_value": 0.01769622057776617
+   },
+   {
+    "feature": "coll_ret_1d",
+    "mask": 0.995,
+    "raw_value": -0.019195908868431193
+   },
+   {
+    "feature": "days_since_last_liq",
+    "mask": 0.991,
+    "raw_value": 1.4223726851851097
+   },
+   {
+    "feature": "n_liq_prior",
+    "mask": 0.99,
+    "raw_value": 10.0
+   },
+   {
+    "feature": "eth_ret_7d",
+    "mask": 0.017,
+    "raw_value": -0.063096970644278
+   },
+   {
+    "feature": "n_coll_assets",
+    "mask": 0.013,
+    "raw_value": 2.0
+   },
+   {
+    "feature": "supply_usd",
+    "mask": 0.012,
+    "raw_value": 10282.68561272574
+   },
+   {
+    "feature": "coll_ret_7d",
+    "mask": 0.012,
+    "raw_value": -0.06327228272596325
+   }
+  ],
+  "own_edges_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 2500.0,
+    "score": 0.004
+   }
+  ],
+  "own_edges_pgexplainer": [
+   {
+    "asset": "USDC",
+    "type": "borrow",
+    "usd_90d": 2500.0,
+    "score": 0.997
+   }
+  ],
+  "neighbour_assets_gnnexplainer": [
+   {
+    "asset": "USDC",
+    "mean_mask": 0.03,
+    "n_edges": 4830
+   }
+  ]
+ }
+]
