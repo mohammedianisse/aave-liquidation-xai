@@ -20,7 +20,14 @@ Everything runs on the free tiers of Google Colab and BigQuery. No paid API is n
 
 ```
 aave-liquidation-xai/
-├── src/                       Python scripts (phases 3 to 5)
+├── sql/
+│   └── 01_extract_aave_events.sql   BigQuery: Aave V3 Pool event logs -> one clean events table
+├── src/                       Python scripts, in run order
+│   ├── fetch_prices.py        daily USD prices per asset (DefiLlama, free, no key)
+│   ├── build_dataset.py       weekly wallet snapshots, 7-day label, time split, graph, leakage self-test
+│   ├── train_lr.py            logistic regression baseline
+│   ├── train_xgb.py           XGBoost baseline and feature-set ablations (--tuned for the regularised run)
+│   ├── train_gnn.py           MLP, GNN-bip, GCN, GraphSAGE, GAT
 │   ├── explain.py             global importance, GNNExplainer, PGExplainer, saliency
 │   ├── explain_quality.py     fidelity (+/-) and cross-seed stability of explanations
 │   ├── robustness.py          explanation robustness under input noise
@@ -29,23 +36,25 @@ aave-liquidation-xai/
 │   ├── make_mock.py           small mock inputs to test phase 4 without a GPU
 │   ├── colab_cells.py         Colab cells for phase 4
 │   └── build_dashboard.py     builds dashboard/dashboard.html from the results
+├── data/
+│   └── tokens.csv             asset address, symbol, decimals (66 tokens)
 ├── notebooks/
 │   └── aave_pipeline2.ipynb   Colab notebook with the printed outputs of the runs in the report
 ├── results/
+│   ├── phase2/                XGBoost results (plain and regularised), per feature set and seed
 │   ├── phase3/                explanations.json, explain_robustness.csv
+│   │   └── early_single_seed/ first single-seed explainer run (GNN permutation vs XGBoost SHAP ranking)
 │   └── phase4/                narratives (Qwen, template), faithfulness and reader-test scores
 └── dashboard/
     ├── dashboard.html         offline dashboard: open it in any browser
     └── screenshot.png
 ```
 
-The phase 1 and 2 scripts (`fetch_prices.py`, `build_dataset.py`, `train_lr.py`, `train_xgb.py`, `train_gnn.py`) are called by the notebook and belong in `src/` as well.
-
 ## Pipeline
 
 | Phase | What | Scripts |
 |---|---|---|
-| 1. Data | Aave V3 events from BigQuery, daily USD prices, weekly wallet snapshots, 7-day label, time split with embargo, wallet-asset graph, no-leakage self-test | `fetch_prices.py`, `build_dataset.py` |
+| 1. Data | Aave V3 events extracted from public Ethereum logs in BigQuery, daily USD prices, weekly wallet snapshots, 7-day label, time split with embargo, wallet-asset graph, no-leakage self-test | `sql/01_extract_aave_events.sql`, `fetch_prices.py`, `build_dataset.py` |
 | 2. Models (RQ1) | LR, XGBoost (plain and regularised), MLP, GNN-bip, GCN, GraphSAGE, GAT, 3 seeds | `train_lr.py`, `train_xgb.py`, `train_gnn.py` |
 | 3. Explanations (RQ2) | GNNExplainer, PGExplainer, saliency; fidelity, stability, robustness | `explain.py`, `explain_quality.py`, `robustness.py` |
 | 4. LLM layer (RQ3) | Qwen2.5-3B and template narratives under four conditions; faithfulness checks; reader test | `llm_explain.py`, `faithfulness.py`, `colab_cells.py` |
@@ -54,12 +63,15 @@ The phase 1 and 2 scripts (`fetch_prices.py`, `build_dataset.py`, `train_lr.py`,
 ## How to run (Google Colab)
 
 1. Upload the scripts to one Colab (or Google Drive) folder and open `notebooks/aave_pipeline2.ipynb`. Set `PROJECT` to your own GCP project in cell 0.
-2. **Phase 1:** `python fetch_prices.py ...` then
-   `python build_dataset.py --bq-project YOUR-GCP-PROJECT --bq-table YOUR_DATASET.aave_v3_eth_events --prices prices_daily.csv --out out --k 7 --selftest`
-   (notebook cells 2 to 4; the self-test must print `PASS`).
+2. **Phase 1:**
+   - Run `sql/01_extract_aave_events.sql` in the BigQuery console (replace `YOUR_PROJECT.YOUR_DATASET` first; it stays within the free 1 TB/month scan).
+   - `python fetch_prices.py --tokens tokens.csv --start 2023-01-01 --end 2026-11-01 --out prices_daily.csv` (`data/tokens.csv` is included; the notebook can also rebuild it).
+   - `python build_dataset.py --bq-project YOUR-GCP-PROJECT --bq-table YOUR_DATASET.aave_v3_eth_events --prices prices_daily.csv --out out --k 7 --selftest`
+     (notebook cells 2 to 4; the self-test must print `PASS`).
 3. **Phase 2:**
    ```
    python train_xgb.py --snapshots out/snapshots.parquet --seeds 3
+   python train_xgb.py --snapshots out/snapshots.parquet --seeds 3 --tuned --out xgb_tuned.csv
    python train_lr.py  --snapshots out/snapshots.parquet
    python train_gnn.py --snapshots out/snapshots.parquet --events out/events_usd.parquet --seeds 3 --sets all --archs mlp,bip,gcn,sage,gat
    ```

@@ -1,0 +1,62 @@
+
+##### TRUE POSITIVE (was liquidated): wallet 0x6544f40f..  snapshot 2026-11-15  | model risk 0.882 (with mask 0.882)
+  position: supply $15,892  debt $11,042  LTV 0.69  prior liquidations 12  7d LTV change +0.15  ETH 30d drawdown -28.4%
+  features the prediction depends on (mask 0-1; the rest are < 0.86):  n_coll_assets 0.88, ltv_chg_7d 0.87, days_since_last_liq 0.87, volatile_collateral_share 0.87, days_since_last_repay 0.87, n_liq_prior 0.87
+  this wallet's own positions that matter:
+asset   type     usd     mask
+ USDC borrow 93980.0 0.847475
+ WETH supply 99598.0 0.134249
+  other wallets holding the same assets (mean edge mask, #edges):
+       mean  count
+asset             
+WETH   0.63   4888
+USDC   0.63   6480
+
+##### TRUE POSITIVE (was liquidated): wallet 0x901bd9ef..  snapshot 2026-11-15  | model risk 0.871 (with mask 0.871)
+  position: supply $779,973  debt $27,846  LTV 0.04  prior liquidations 53  7d LTV change +0.01  ETH 30d drawdown -28.4%
+  features the prediction depends on (mask 0-1; the rest are < 0.81):  coll_ret_7d 0.83, supply_usd 0.82, n_liq_prior 0.82, coll_ret_1d 0.81, days_since_last_repay 0.81, debt_ret_1d 0.81
+  this wallet's own positions that matter:
+asset   type     usd     mask
+ USDC borrow 24346.0 0.404792
+ LINK supply 16210.0 0.152883
+ WETH supply  7844.0 0.151298
+  other wallets holding the same assets (mean edge mask, #edges):
+       mean  count
+asset             
+LINK   0.71    490
+WETH   0.59   4888
+USDC   0.57   6480
+
+##### TRUE POSITIVE (was liquidated): wallet 0x26560857..  snapshot 2026-11-15  | model risk 0.863 (with mask 0.863)
+  position: supply $2,061  debt $1,486  LTV 0.72  prior liquidations 7  7d LTV change +0.15  ETH 30d drawdown -28.4%
+  features the prediction depends on (mask 0-1; the rest are < 0.85):  stable_debt_share 0.87, days_since_last_repay 0.86, n_liq_prior 0.86, coll_ret_1d 0.86, ltv_proxy 0.85, volatile_collateral_share 0.85
+  this wallet's own positions that matter:
+asset   type    usd     mask
+ WETH supply 8454.0 0.149354
+ USDT borrow 5994.0 0.146205
+  other wallets holding the same assets (mean edge mask, #edges):
+       mean  count
+asset             
+WETH   0.63   4888
+USDT   0.57   5850
+
+##### FALSE ALARM (not liquidated): wallet 0x1eff7e4d..  snapshot 2026-06-07  | model risk 0.906 (with mask 0.905)
+  position: supply $9,615  debt $27,082  LTV 2.82  prior liquidations 6  7d LTV change +0.62  ETH 30d drawdown -33.8%
+  features the prediction depends on (mask 0-1; the rest are < 0.88):  volatile_collateral_share 0.91, coll_ret_7d 0.91, eth_dd_30d 0.89, n_liq_prior 0.89, days_since_last_repay 0.89, days_since_last_liq 0.88
+  this wallet's own positions that matter:
+    (none)
+  other wallets holding the same assets (mean edge mask, #edges):
+    (none)
+
+##### FALSE ALARM (not liquidated): wallet 0xde092a22..  snapshot 2026-08-02  | model risk 0.893 (with mask 0.886)
+  position: supply $6,083  debt $3,510  LTV 0.58  prior liquidations 72  7d LTV change +0.00  ETH 30d drawdown -3.6%
+  features the prediction depends on (mask 0-1; the rest are < 0.92):  volatile_collateral_share 0.94, days_since_last_repay 0.94, n_liq_prior 0.93, coll_vol_30d 0.93, debt_ret_1d 0.93, ltv_proxy 0.92
+  this wallet's own positions that matter:
+asset   type    usd     mask
+ USDC borrow 7034.0 0.547546
+ WETH supply 8116.0 0.195294
+  other wallets holding the same assets (mean edge mask, #edges):
+       mean  count
+asset             
+WETH   0.64   5119
+USDC   0.57   4784

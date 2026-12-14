@@ -3,6 +3,6 @@ out/
 models/
 *.parquet
 prices_daily.csv
-tokens.csv
+/tokens.csv
 __pycache__/
 .ipynb_checkpoints/
